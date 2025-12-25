@@ -1,0 +1,155 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.app {
+  padding: 24px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.header p {
+  margin: 4px 0 20px;
+  color: #94a3b8;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 24px;
+}
+
+.panel {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.table th,
+.table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #334155;
+}
+
+.table tbody tr:hover {
+  background: #334155;
+  cursor: pointer;
+}
+
+.row-selected {
+  background: #475569;
+}
+
+.badge {
+  background: #0f172a;
+  padding: 4px 10px;
+  border-radius: 8px;
+  border: 1px solid #475569;
+}
+
+.client-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.client-block {
+  margin-top: 20px;
+}
+
+.table.small td,
+.table.small th {
+  font-size: 12px;
+}
+
+.loading {
+  font-size: 20px;
+  text-align: center;
+  margin-top: 100px;
+}
+/* ----------------------------- */
+/* 🌙 DARK MODE CASHFLOWLENS     */
+/* ----------------------------- */
+
+.cfl-dark {
+  --cfl-bg: #0f172a;
+  --cfl-bg-elevated: #1e293b;
+  --cfl-border-subtle: #334155;
+  --cfl-text-main: #f1f5f9;
+  --cfl-text-muted: #94a3b8;
+  --cfl-primary: #818cf8;
+  --cfl-primary-soft: #1e1b4b;
+  --cfl-primary-strong: #6366f1;
+  --cfl-success: #34d399;
+  --cfl-danger: #f87171;
+
+  background: radial-gradient(circle at top left, #1e1b4b 0, #0f172a 40%, #020617 100%);
+}
+
+.cfl-dark .cfl-panel {
+  background: rgba(30, 41, 59, 0.9);
+  border-color: rgba(51, 65, 85, 0.7);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.4);
+}
+
+.cfl-dark .cfl-header {
+  background: rgba(30, 41, 59, 0.8);
+  border-color: rgba(51, 65, 85, 0.7);
+}
+
+.cfl-dark .cfl-kpi {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  border-color: rgba(51, 65, 85, 0.7);
+}
+
+.cfl-dark .cfl-list-row {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  border-color: rgba(51, 65, 85, 0.7);
+}
+
+.cfl-dark .cfl-import-zone {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  border-color: rgba(99, 102, 241, 0.5);
+}
+
+.cfl-dark .cfl-btn-ghost {
+  background: rgba(30, 41, 59, 0.6);
+  border-color: rgba(71, 85, 105, 0.7);
+  color: #e2e8f0;
+}
+
+.cfl-dark .cfl-btn-primary {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  box-shadow: 0 14px 30px rgba(79, 70, 229, 0.4);
+}
+
+.cfl-dark .cfl-sidebar {
+  background: rgba(2, 6, 23, 0.95);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7);
+}
+
+.cfl-dark .cfl-nav-item {
+  color: #94a3b8;
+}
+
+.cfl-dark .cfl-nav-item.cfl-nav-active {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+}
+
+.cfl-dark .cfl-chart {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+}
